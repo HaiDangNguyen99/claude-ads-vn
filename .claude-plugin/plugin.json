@@ -1,13 +1,13 @@
 {
-  "name": "claude-ads",
+  "name": "ads-vn",
   "version": "2.1.0",
-  "description": "Claude-first, portable paid-media operations for Google, Meta, YouTube, LinkedIn, TikTok, Microsoft, Apple, Amazon, Reddit, Pinterest, Snapchat, and X. Source-grounded audits, plans, creative workflows, monitoring, experiments, versioned JSON reports, deterministic findings and evidence coverage, and capability-gated account changes.",
+  "description": "Vietnamese edition of claude-ads by Hai Dang (HaiDangNguyen99): replies in Vietnamese, VND and Vietnam time, prioritizes Meta, TikTok, Google and Shopee, adds Vietnam ad-law check points. Based on AgriciDaniel/claude-ads (MIT).",
   "author": {
-    "name": "AgriciDaniel",
-    "url": "https://github.com/AgriciDaniel"
+    "name": "Hai Dang Nguyen (HaiDangNguyen99)",
+    "url": "https://github.com/HaiDangNguyen99"
   },
-  "homepage": "https://agricidaniel.com/blog/claude-code-ad-agency",
-  "repository": "https://github.com/AgriciDaniel/claude-ads",
+  "homepage": "https://github.com/HaiDangNguyen99/claude-ads-vn",
+  "repository": "https://github.com/HaiDangNguyen99/claude-ads-vn",
   "license": "MIT",
   "keywords": [
     "agent-skills",
@@ -34,7 +34,13 @@
     "claude-code-skill",
     "codex-cli",
     "cursor",
-    "multi-host"
+    "multi-host",
+    "vietnam",
+    "vietnamese",
+    "shopee-ads"
   ],
-  "skills": ["./ads/", "./skills/"]
+  "skills": [
+    "./ads/",
+    "./skills/"
+  ]
 }

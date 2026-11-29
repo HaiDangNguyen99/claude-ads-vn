@@ -1,23 +1,23 @@
 {
-  "name": "ai-marketing-hub-claude-ads",
+  "name": "ads-vn",
   "owner": {
-    "name": "AgriciDaniel"
+    "name": "Hai Dang Nguyen (HaiDangNguyen99)"
   },
   "metadata": {
-    "description": "Claude-first, portable paid-media operations across 12 advertising platforms.",
+    "description": "Bản Việt hóa claude-ads cho người Việt: ưu tiên Facebook/Instagram, TikTok, Google, Shopee. Dựa trên AgriciDaniel/claude-ads (MIT).",
     "version": "2.1.0"
   },
   "plugins": [
     {
-      "name": "claude-ads",
+      "name": "ads-vn",
       "source": "./",
-      "description": "Claude-first, portable paid-media operations across 12 advertising platforms with source-grounded audits, deterministic findings and evidence coverage, lifecycle workflows, versioned JSON reports, and capability-gated account changes.",
+      "description": "Vietnamese edition of claude-ads by Hai Dang (HaiDangNguyen99): replies in Vietnamese, VND and Vietnam time, prioritizes Meta, TikTok, Google and Shopee, adds Vietnam ad-law check points. Based on AgriciDaniel/claude-ads (MIT).",
       "version": "2.1.0",
       "author": {
-        "name": "AgriciDaniel"
+        "name": "Hai Dang Nguyen (HaiDangNguyen99)"
       },
-      "homepage": "https://agricidaniel.com/blog/claude-code-ad-agency",
-      "repository": "https://github.com/AgriciDaniel/claude-ads",
+      "homepage": "https://github.com/HaiDangNguyen99/claude-ads-vn",
+      "repository": "https://github.com/HaiDangNguyen99/claude-ads-vn",
       "license": "MIT",
       "category": "marketing",
       "tags": [
@@ -42,7 +42,10 @@
         "ppc",
         "optimization",
         "creative-generation",
-        "multi-host"
+        "multi-host",
+        "vietnam",
+        "vietnamese",
+        "shopee-ads"
       ],
       "keywords": [
         "agent-skills",
@@ -66,7 +69,7 @@
       "author": {
         "name": "AI Marketing Hub"
       },
-      "repository": "https://github.com/AgriciDaniel/claude-ads",
+      "repository": "https://github.com/HaiDangNguyen99/claude-ads-vn",
       "license": "MIT",
       "category": "marketing",
       "tags": [

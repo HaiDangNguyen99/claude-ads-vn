@@ -1,6 +1,6 @@
 ---
 name: ads
-description: "Operate professional paid advertising across Google, Meta, YouTube, LinkedIn, TikTok, Microsoft, Apple, Amazon, Reddit, Pinterest, Snapchat, and X. Use for account intake, source-grounded audits, strategy, budget and measurement planning, creative production, experiments, reporting, monitoring, and explicitly approved campaign changes. Also trigger on PPC, paid social, retail media, attribution, tracking, landing pages, cross-platform conversion totals, negative keywords or search terms, beta-feature scoring, stale platform claims, API-token or credential setup, campaign deletion, and safe Claude Ads installation or uninstall."
+description: "Operate professional paid advertising across Google, Meta, YouTube, LinkedIn, TikTok, Microsoft, Apple, Amazon, Reddit, Pinterest, Snapchat, and X. Use for account intake, source-grounded audits, strategy, budget and measurement planning, creative production, experiments, reporting, monitoring, and explicitly approved campaign changes. Also trigger on PPC, paid social, retail media, attribution, tracking, landing pages, cross-platform conversion totals, negative keywords or search terms, beta-feature scoring, stale platform claims, API-token or credential setup, campaign deletion, safe Claude Ads installation or uninstall, Vietnamese-language requests, the Vietnam market, and Shopee Ads."
 ---
 
 # Claude Ads
@@ -27,6 +27,20 @@ and make every completion claim traceable to evidence produced in the run.
 9. Verify produced artifacts and actions with tool results before saying the work
    is complete.
 10. End with owners, next actions, measurement windows, and rollback notes.
+
+## Vietnam edition (claude-ads-vn)
+
+This edition is localized for Vietnam by Hai Dang (HaiDangNguyen99), based on
+AgriciDaniel/claude-ads (MIT). When the operator writes Vietnamese, names
+Vietnam as the geography, or uses VND:
+
+- Load `references/vietnam-market.md` first. Reply in Vietnamese, default to
+  `VND` and `Asia/Ho_Chi_Minh`, and keep IDs, statuses, and JSON keys in English.
+- Prioritize Meta (Facebook and Instagram), TikTok, Google (with YouTube), and
+  Shopee, in that order, before other platforms.
+- `/ads shopee` or a Shopee request routes to `ads-audit` scoped to Shopee with
+  `references/shopee-ads-audit.md`. Report Shopee as a separate supplementary
+  section that never enters the twelve-platform score.
 
 ## Context intake
 
@@ -324,6 +338,8 @@ never hardcode `~/.claude`. Load only what the request needs:
 - `references/conversion-tracking.md`: measurement foundations.
 - `references/compliance.md` and `references/compliance-requirements.md`: policy and regulation.
 - `references/mcp-integration.md`: integration and approval boundaries.
+- `references/vietnam-market.md` and `references/shopee-ads-audit.md`: Vietnam
+  defaults, local ad-law check points, and the supplementary Shopee catalog.
 - `references/additional-platforms.md`: evidence gates for channels outside the
   twelve-platform product contract; load only for adjacent-channel planning.
 - `references/automation-tier-classifier.md`: account automation maturity.

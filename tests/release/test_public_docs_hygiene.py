@@ -12,6 +12,7 @@ ROOT = Path(__file__).resolve().parents[2]
 DASHES = (chr(0x2013), chr(0x2014))
 OWNED_TEXT_FILES = (
     "README.md",
+    "README.en.md",
     "CONTRIBUTING.md",
     "SECURITY.md",
     "SUPPORT.md",
@@ -75,7 +76,7 @@ def test_security_policy_is_accurate_about_pdf_paths_and_versions() -> None:
 
 def test_support_does_not_point_at_a_missing_readme_faq() -> None:
     support = _text("SUPPORT.md")
-    readme = _text("README.md")
+    readme = _text("README.en.md")
     assert "FAQ" not in support
     for heading in ("Quickstart", "Installation", "Commands"):
         assert re.search(rf"^## {heading}$", readme, flags=re.MULTILINE)
@@ -83,7 +84,7 @@ def test_support_does_not_point_at_a_missing_readme_faq() -> None:
 
 
 def test_readme_states_status_quickstart_and_experimental_hosts() -> None:
-    readme = _text("README.md")
+    readme = _text("README.en.md")
     assert "development candidate" in readme
     assert "control-plane/RELEASE_REQUIREMENTS.md" in readme
     assert "All twelve account-health scoring profiles are disabled" in readme

@@ -29,6 +29,13 @@ platform whose required worker, sources, inputs, or controls are missing.
 10. Write one atomic run bundle and render the requested reports.
 11. Verify bundle completeness, citations, privacy, and render integrity.
 
+## Shopee (Vietnam edition)
+
+Shopee has no platform worker or scoring profile. When Shopee is requested, read
+`ads/references/shopee-ads-audit.md` (resolved from the plugin root, the directory that holds `ads/` and `skills/`), evaluate its SH controls in the main
+session from the supplied Seller Centre export, and render them as a separate
+supplementary section. Never add Shopee to the platform or portfolio score.
+
 ## Platform workers
 
 Use a dedicated worker for every selected platform:

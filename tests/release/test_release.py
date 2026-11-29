@@ -295,12 +295,13 @@ def test_audit_rejects_case_insensitive_path_collisions(tmp_path: Path) -> None:
 def test_marketplace_install_identifier_is_normalized() -> None:
     root = RELEASE_SCRIPT.parents[1]
     readme = (root / "README.md").read_text(encoding="utf-8")
+    readme += (root / "README.en.md").read_text(encoding="utf-8")
     marketplace = json.loads(
         (root / ".claude-plugin/marketplace.json").read_text(encoding="utf-8")
     )
-    assert "/plugin marketplace add agricidaniel/claude-ads" in readme
-    assert "/plugin marketplace add AgriciDaniel/claude-ads" not in readme
-    assert f"/plugin install claude-ads@{marketplace['name']}" in readme
+    assert "/plugin marketplace add haidangnguyen99/claude-ads-vn" in readme
+    assert "/plugin marketplace add HaiDangNguyen99/claude-ads-vn" not in readme
+    assert f"/plugin install ads-vn@{marketplace['name']}" in readme
 
 
 def test_package_is_deterministic_public_safe_and_verifiable(tmp_path: Path) -> None:
@@ -753,13 +754,13 @@ def test_claude_command_contract_distinguishes_plugin_namespace() -> None:
     assert product["canonical_command"] == "/ads"
     assert product["runtime_commands"] == {
         "claude_standalone_skill": "/ads",
-        "claude_plugin": "/claude-ads:ads",
+        "claude_plugin": "/ads-vn:ads",
     }
     readme = (root / "README.md").read_text(encoding="utf-8")
     boundaries = (root / "control-plane/PRODUCT_BOUNDARIES.md").read_text(encoding="utf-8")
     for text in (readme, boundaries):
         assert "/ads" in text
-        assert "/claude-ads:ads" in text
+        assert "/ads-vn:ads" in text
 
 
 GROUNDING_WINDOW_AS_OF = release.date(2026, 9, 10)
